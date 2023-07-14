@@ -16,7 +16,7 @@
 
 - You can separate passes into different files (Only OpenEXR Multilayer format) by enabling Separate layers
 - You can enable Use Blender's output, to render files where you want (if output is a folder, the name of files will be "srt_xxxx.xxx")
-- You can enable Don't delete cropped files to preserve , split files
+- You can enable Don't delete cropped files to preserve split files - ???
 
 
 ### Animated border	
