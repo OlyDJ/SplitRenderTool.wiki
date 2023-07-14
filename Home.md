@@ -21,7 +21,7 @@ After selecting the number of splits, it will render them, and additionally it w
 
 ### Guides and Info
 
-- How to install this addon
+- [How to install this addon](https://github.com/OlyDJ/SplitRenderTool/wiki/How-to-install-this-addon)
 - How to use this addon
 
 ### Troubleshooting
