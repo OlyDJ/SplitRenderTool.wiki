@@ -2,7 +2,7 @@
 
 QUESTION:
 
-I've tried the difference between render normally (F12) and with SRT splitting the image into 384 splits... Normal render tooks 30s to finish the render, while SRT needs almost 2 minutes. Is this normal? Because it is too much difference.
+I've tried the difference between render normally (F12) and with SRT splitting the image into 384 splits... Normal render tooks 30s to finish, while SRT needs almost 2 minutes. Is this normal? Because it is too much difference.
 
 ANSWER:
 
@@ -62,11 +62,11 @@ To solve it, in the Image Node, set "Frames", "Start Frame" and "Offset" values 
 
 QUESTION:
 
-I've setted Blur Edges to 30 pixels, but the final image has no blur on the edges at all. What happens?
+I've setted Blur Edges to 30 pixels, but the final image has no blur on the edges at all. What happened?
 
 ANSWER:
 
-SRT automatically detects the size of crop region, and compares it with the size setted on Blur Edges option. If the blur size is smaller than the crop size, then SRT ignores the setting. That is perfectly normal, and is not an addon limitation or bug.
+SRT automatically detects the size of crop region, and compares it with the size setted on Blur Edges option. If the blur size is bigger than the crop size, then SRT ignores the setting. That is perfectly normal, and is not an addon limitation or bug.
 You are trying to add a blur size bigger than the image, so the square borders would be visible. To solve it you need to lower Blur Edges value, or set crop region bigger. 
 
 ----------------
