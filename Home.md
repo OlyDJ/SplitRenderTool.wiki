@@ -26,4 +26,4 @@ After selecting the number of splits, it will render them, and additionally it w
 
 ### Troubleshooting
 
-- Most asked questions
+- [Most asked question](https://github.com/OlyDJ/SplitRenderTool/wiki/Most-asked-questions)
