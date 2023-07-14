@@ -1,15 +1,15 @@
 ## What is Split Render Tool addon?
 
-Are you getting "System is out of GPU memory" error? Do you want/need to render a 32K image? Did you render a sequence in which one object is wrong, but you don't want to render the hole sequence again? Do you have some older graphics cards (2GB, 4GB, etc) that can't process any of your projects?
+Are you getting "System is out of GPU memory" error? Do you want/need to render a 32K image? Did you render a sequence in which one object is wrong, but you don't want to render the whole sequence again? Do you have some older graphics cards (2GB, 4GB, etc) that can't process any of your projects?
 Split Render Tool is the addon you need.
 
 SRT brings 2 different functionalities to you:
-On one hand, you will be able to animate Blender's crop area frame by frame, bringing the ability to render any part in your scene. This way you don't need to render the hole frame, saving you a lot of time.
+On one hand, you will be able to animate Blender's crop area frame by frame, bringing the ability to render any part in your scene. This way you don't need to render the whole frame, saving you a lot of time.
 And on the other hand, it claims to be able to render any file size and any project, on any hardware using your GPU (NOTE: 512 and 1GB GPUs will not be able to render large files resolutions yet, like 8K +). It will split the render into small pieces, and merge them later. User interaction is not needed at all to merge split files.
 
-SRT goes far away from other similar addons, being able to render single frames and animations. It renders in any file format, and there is an option to render in OpenEXR Multilayer format separate passes into different files.
+SRT goes far away from other similar addons, being able to render single frames, and animations. It renders in any file format, and there is an option to render in OpenEXR Multilayer format with separate passes into different files.
 
-It is well known that split a render into several pieces and merge them later has issues with Denoising internal AI. Blender Denoising works by analizing all the image, processing all pixels, and returning the final image. So when we split an image, it just analize those pixels, but AI does not know what is beyond them. The resulting image after merge all pieces will have at the borders some pixels that not match with the rest of the image. Leaving us with a useless image.
+It is well known that split a render into several pieces and merge them later has issues with Denoising internal AI. Blender Denoising works by analizing all the image, processing all pixels, and returning the final image. So when we split an image, it just analize those pixels, but AI does not know what is beyond them. The resulting image after merge all pieces will have at the borders some pixels that will not match with the rest of the image. Leaving us with a useless image.
 
 SRT fixes that issue WITHOUT user interaction. This is how it handles the render:
 
