@@ -2,6 +2,8 @@
 	
 - Due to the nature of SRT, the project file from within its executed will be slightly modified and saved. SRT automatically detects any failure on its processes, and shows a button to fix them (if is the case). Anyway, it is A GOOD PRACTICE to duplicate your original project (to have a backup of it) before use SRT.
 
+- Save your project (IMPORTANT)
+
 
 ### Split Render
 	
