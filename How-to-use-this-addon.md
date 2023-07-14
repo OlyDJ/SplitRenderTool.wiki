@@ -1,8 +1,8 @@
 ### First steps
 	
-- Due to the nature of SRT, the project file from within its executed will be slightly modified and saved. SRT automatically detects any failure on its processes, and shows a button to fix them (if is the case). Anyway, it is A GOOD PRACTICE to duplicate your original project (to have a backup of it) before use SRT.
+- Due to the nature of SRT, the project file from where executed will be slightly modified and saved. SRT automatically detects any failure on its processes, and shows a button to fix them (if is the case). Anyway, it is A GOOD PRACTICE to duplicate your original project (to have a backup of it) before use SRT.
 
-- Save your project (IMPORTANT)
+- If is not already saved, do it.
 
 
 ### Split Render
@@ -18,7 +18,7 @@
 - Select "Split Render" method
 
 - Select number of splits (I've managed to render a 16k image with 6 splits in an AMD RADEON 570 4GB, but it depends on the complexity of the project too)
-	(NOTE: the more splits, the more time will spent to finish the image)
+	(NOTE: the more splits, the more time will need to finish the image)
 
 ![SRT_03](https://github.com/OlyDJ/SplitRenderTool/assets/22233240/307ced70-f785-42a8-825f-77d2b104d096)
 
@@ -45,7 +45,7 @@
 
 ![SRT_06](https://github.com/OlyDJ/SplitRenderTool/assets/22233240/88df9379-e095-4007-a862-f8e9d2d4b5e2)
 
-- Jump to the frame you want to add key, expand Animated border settings tab, set the crop region to your liking, and press Add keyframe button.
+- Jump to the frame where you want to add a key, expand Animated border settings tab, set the crop region to your liking, and press Add keyframe button.
 
 ![SRT_07](https://github.com/OlyDJ/SplitRenderTool/assets/22233240/9ea95fe8-e441-471a-b24a-51c5c2ea5de5)
 
