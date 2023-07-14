@@ -1,9 +1,11 @@
 ----------------
 
 QUESTION:
+
 I've tried the difference between render normally (F12) and with SRT splitting the image into 384 splits... Normal render tooks 30s to finish the render, while SRT needs almost 2 minutes. Is this normal? Because it is too much difference.
 
 ANSWER:
+
 First of all, SRT (Split Render) is intended to work with very high resolutions (8K, 16K, 32K, etc), or with very big projects that a 2GB (for example) graphics card can't process. 
 SRT processes are time consuming. The more splits, the more time will be needed to process them. So try to render with less splits. I've managed to render a 16K image with just 6 splits.
 OpenEXR Multilayer format has some impact in time consuming, but the benefits of having all passes in the same file wins...
