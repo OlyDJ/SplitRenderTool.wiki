@@ -9,6 +9,8 @@
 
 - Click Enable SRT button in addon preferences
 
+- Select "Split Render" method
+
 - Select number of splits (I've managed to render a 16k image with 6 splits in an AMD RADEON 570 4GB, but it depends on the complexity of the project too)
 	(NOTE: the more splits, the more time will spent to finish the image)
 
@@ -24,6 +26,8 @@
 - Set your scene settings as usual (file format, resolution, start and end frames, passes, etc).
 
 - Click Enable SRT button in addon preferences
+
+- Select "Animated Border" method
 
 - Jump to the frame you want to add key, expand Animated border settings tab, set the crop region to your liking, and press Add keyframe button.
 
