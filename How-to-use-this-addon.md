@@ -7,7 +7,9 @@
 	
 - Set your scene settings as usual (file format, resolution, start and end frames, passes, etc)
 
-- Select number of splits in addon preferences (I've managed to render a 16k image with 6 splits in an AMD RADEON 570 4GB, but it depends on the complexity of the project too)
+- Click Enable SRT button in addon preferences
+
+- Select number of splits (I've managed to render a 16k image with 6 splits in an AMD RADEON 570 4GB, but it depends on the complexity of the project too)
 	(NOTE: the more splits, the more time will spent to finish the image)
 
 - And click Render image or Render animation button
