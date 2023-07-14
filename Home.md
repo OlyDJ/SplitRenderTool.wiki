@@ -15,7 +15,8 @@ SRT fixes that issue WITHOUT user interaction. This is how it handles the render
 
 After selecting the number of splits, it will render them, and additionally it will render the borders with some margin. Then it compose the split images into one image, and it will add those additional borders on top of it.
 
-[Blender Market](https://blendermarket.com/products/flipfluids)
+VERY SOON at Blender Market and Gumroad!!!
+
 
 ## Documentation
 
