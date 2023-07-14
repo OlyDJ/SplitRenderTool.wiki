@@ -23,6 +23,8 @@
 
 - Set your scene settings as usual (file format, resolution, start and end frames, passes, etc).
 
+- Click Enable SRT button in addon preferences
+
 - Jump to the frame you want to add key, expand Animated border settings tab, set the crop region to your liking, and press Add keyframe button.
 
 - You need at least 2 keyframes (obviously) to Bake the animation (in order to setup all frames between keyframes).
