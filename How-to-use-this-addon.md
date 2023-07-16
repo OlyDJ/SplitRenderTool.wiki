@@ -51,8 +51,7 @@
 
 - You need at least 2 keyframes (obviously) to Bake the animation (in order to setup all frames between keyframes). 
 
-- Once created, adjust Start and End frames to the first and last keyframes you just created, and press "Bake animation". Wait until it finishes playing the animation.
-	(NOTE: Additionally you can scroll the timeline to create the bake info, from Blender 3.6 +)
+- Once created, press "Bake animation". Wait until it finishes baking the animation.
 
 ![SRT_08](https://github.com/OlyDJ/SplitRenderTool/assets/22233240/cc1cac29-e328-4fc7-aea9-da9ce3f64913)
 
