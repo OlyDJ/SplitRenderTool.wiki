@@ -33,6 +33,8 @@
 ![SRT_05](https://github.com/OlyDJ/SplitRenderTool/assets/22233240/04fb19e4-8443-43bc-979a-df63968b2361)
 
 
+
+
 ### Animated border	
 
 - Set your scene settings as usual (file format, resolution, start and end frames, passes, etc).
@@ -51,7 +53,7 @@
 
 - You need at least 2 keyframes (obviously) to Bake the animation (in order to setup all frames between keyframes). 
 
-- Once created, press "Bake animation". Wait until it finishes baking the animation.
+- Once created, press "Bake animation" and wait until it finishes the process.
 
 ![SRT_08](https://github.com/OlyDJ/SplitRenderTool/assets/22233240/cc1cac29-e328-4fc7-aea9-da9ce3f64913)
 
