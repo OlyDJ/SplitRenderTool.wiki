@@ -11,7 +11,7 @@ And on the other hand, it claims to be able to render any file size and any proj
 
 SRT goes far away from other similar add-ons, being able to render single frames, and animations. Render in any file format, being able (in OpenEXR Multilayer format) to separate passes into different files.
 
-### Split Render feature
+### Split Render feature:
 
 It is well known that split a render into several pieces and merge them later has issues with Denoising internal AI. Blender Denoising works by analising all the image, processing all pixels, and returning the final image. So when we split an image, it just analise those pixels, but AI does not know what is beyond them. The resulting image after merge all pieces will have at the borders some pixels that will not match with the rest of the image. Leaving us with a useless image.
 
@@ -25,7 +25,7 @@ After selecting the number of splits, it will render them, and additionally it w
 - Option in OpenEXR Multilayer format to separate passes into different files.
 - System failure detector. If anything goes wrong, SRT detects it and offers you the option to fix it with one click. 
 
-### Animated Border feature
+### Animated Border feature:
 
 This feature will save you a lot of render time. After a render, it can happen that some object is wrong, or you forgot to hide something. With this add-on you will be able to animate Blender's Crop Region along the timeline (just like any other property). 
 
