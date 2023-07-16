@@ -3,7 +3,7 @@
 Are you getting "System is out of GPU memory" error? Do you want/need to render a 32K image? Did you render a sequence in which one object is wrong, but you don't want to render the whole sequence again? Do you have some older graphics cards (2GB, 4GB, etc) that can't process any of your projects?
 Split Render Tool is the add-on you need.
 
-Supports Blender 2.93.3 - 3.6, and both Cycles and Eevee engines.
+Supports Blender 2.93.3 - 3.6, and both Cycles and Eevee engines. (NOTE: Eevee does not support Split Render animations yet)
 
 SRT brings 2 different functionalities to you:
 On one hand, you will be able to animate Blender's crop area frame by frame, bringing the ability to render any part in your scene. This way you don't need to render the whole frame, saving you a lot of time.
@@ -11,11 +11,20 @@ And on the other hand, it claims to be able to render any file size and any proj
 
 SRT goes far away from other similar add-ons, being able to render single frames, and animations. Render in any file format, being able (in OpenEXR Multilayer format) to separate passes into different files.
 
+### Split Render feature
+
 It is well known that split a render into several pieces and merge them later has issues with Denoising internal AI. Blender Denoising works by analising all the image, processing all pixels, and returning the final image. So when we split an image, it just analise those pixels, but AI does not know what is beyond them. The resulting image after merge all pieces will have at the borders some pixels that will not match with the rest of the image. Leaving us with a useless image.
 
 SRT fixes that issue WITHOUT user interaction. This is how it handles the render:
 
 After selecting the number of splits, it will render them, and additionally it will render the borders with some margin. Then it compose the split images into one image, and it will add those additional borders on top of it.
+
+### Animated Border feature
+
+This feature will save you a lot of render time. After a render, it can happen that some object is wrong, or you forgot to hide something. With this add-on you will be able to animate Blender's Crop Region along the timeline (just like any other property). 
+
+First you need to create keyframes using the in-built Keyframe System, then you must bake the animation (to process the rest of frames).
+
 
 VERY SOON at Blender Market and Gumroad!!!
 
