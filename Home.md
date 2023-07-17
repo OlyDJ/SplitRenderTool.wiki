@@ -13,7 +13,7 @@ SRT goes far away from other similar add-ons, being able to render single frames
 
 ### Split Render feature:
 
-It is well known that split a render into several pieces and merge them later has issues with Denoising internal AI. Blender Denoising works by analising all the image, processing all pixels, and returning the final image. So when we split an image, it just analise those pixels, but AI does not know what is beyond them. The resulting image after merge all pieces will have at the borders some pixels that will not match with the rest of the image. Leaving us with a useless image.
+It is well known that split a render into several pieces and merge them later has issues with Denoise internal AI. Blender Denoise works by analyzing all the image, processing all pixels, and returning the final image. So when we split an image, it just analyze those pixels, but AI does not know what is beyond them. The resulting image after merge all pieces will have at the borders some pixels that will not match with the rest of the image. Leaving us with a useless image.
 
 SRT fixes that issue WITHOUT user interaction. This is how it handles the render:
 
