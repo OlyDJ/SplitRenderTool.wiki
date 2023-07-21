@@ -52,7 +52,8 @@ GPUs with 512, 1GB and 2GB might not be able to render big resolutions (8K +). T
 
 By default the output is set to a new folder in Blender' s file folder, called as the Blend file. And the images names start with "srt_" followed by frame number (ex: srt_0012.xxx)
 
-VERY SOON at Blender Market and Gumroad!!!
+DEMO - Gumroad: https://oliviercrespo.gumroad.com/l/SplitRenderTool_DEMO
+Gumroad: https://oliviercrespo.gumroad.com/l/SplitRenderTool
 
 
 ## Documentation
