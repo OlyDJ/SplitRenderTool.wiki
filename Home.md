@@ -54,7 +54,9 @@ By default the output is set to a new folder in Blender' s file folder, called a
 
 DEMO - Gumroad: https://oliviercrespo.gumroad.com/l/SplitRenderTool_DEMO 
 
-Gumroad: https://oliviercrespo.gumroad.com/l/SplitRenderTool
+Gumroad: https://oliviercrespo.gumroad.com/l/SplitRenderTool 
+
+Video: https://youtu.be/YtLWObFs2yU 
 
 
 ## Documentation
