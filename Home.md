@@ -56,6 +56,8 @@ DEMO - Gumroad: https://oliviercrespo.gumroad.com/l/SplitRenderTool_DEMO
 
 Gumroad: https://oliviercrespo.gumroad.com/l/SplitRenderTool 
 
+BlenderMarket: https://blendermarket.com/products/split-render-tool 
+
 Video: https://youtu.be/YtLWObFs2yU 
 
 
