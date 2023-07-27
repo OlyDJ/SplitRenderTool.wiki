@@ -2,7 +2,7 @@
 
 QUESTION:
 
-I've tried the difference between render normally (F12) and with SRT splitting the image into 384 splits... Normal render tooks 30s to finish, while SRT needs almost 2 minutes. Is this normal? Because it is too much difference.
+I've tried the difference between render normally (F12) and with SRT splitting the image into 384 splits... Normal render took 30s to finish, while SRT needs almost 2 minutes. Is this normal? Because it is too much difference.
 
 ANSWER:
 
@@ -40,7 +40,7 @@ You just need to create keyframes with the "Add keyframe" button along the timel
 
 QUESTION:
 
-Are you kidding me? Why is "Render animated border" button greyed even after keyframes creation? This addon does not work (to not say that is a sh**...)
+Are you kidding me? Why is "Render animated border" button greyed even after keyframes creation? This add-on does not work (to not say that is a sh**...)
 
 ANSWER:
 
@@ -51,22 +51,32 @@ When you finish to create keyframes, press "Bake animation" button. The player s
 
 QUESTION:
 
-While previewing the final composition (Animated border), why some frames are hidded and/or the blurred mask (either square or ellipse) doesn't look right?
+While previewing the final composition (Animated border), why some frames are hided and/or the blurred mask (either square or ellipse) doesn't look right?
 
 ANSWER:
 
-When Render is started, SRT takes the current Start and End frames to process. The Image Node then is setted based on those frames, but it ignores if there are more frames rendered before. The issue is that baked frames information is used entirely to create keyframes to every frame in bake.
+When Render is started, SRT takes the current Start and End frames to process. The Image Node then is set based on those frames, but it ignores if there are more frames rendered before. The issue is that baked frames information is used entirely to create keyframes to every frame in bake.
 To solve it, in the Image Node, set "Frames", "Start Frame" and "Offset" values according to your rendered files (just take a look at your render folder). 
 
 ----------------
 
 QUESTION:
 
-I've setted Blur Edges to 30 pixels, but the final image has no blur on the edges at all. What happened?
+I've set up Blur Edges to 30 pixels, but the final image has no blur on the edges at all. What happened?
 
 ANSWER:
 
-SRT automatically detects the size of crop region, and compares it with the size setted on Blur Edges option. If the blur size is bigger than the crop size, then SRT ignores the setting. That is perfectly normal, and is not an addon limitation or bug.
+SRT automatically detects the size of crop region, and compares it with the size set on Blur Edges option. If the blur size is bigger than the crop size, then SRT ignores the setting. That is perfectly normal, and is not an add-on limitation or bug.
 You are trying to add a blur size bigger than the image, so the square borders would be visible. To solve it you need to lower Blur Edges value, or set crop region bigger. 
+
+----------------
+
+QUESTION:
+
+While rendering each part, takes (for example) around 30 seconds. Only sometimes, from one of those parts, the rendering time increases drastically. Why?
+
+ANSWER:
+
+Usually the reason is because render region size is almost to the limits of your GPU's capabilities. Less splits means less render times, but in that case maybe is better to select more splits.
 
 ----------------
