@@ -9,10 +9,7 @@ v1.0:
 v1.1:
 
 - Added new feature: Object Border. Crop render based on selected objects. You just need to select the object/objects you want to render, then press Bake button and render. Support for ALL MODIFIERS including, of course, Geometry Nodes.
-
    (NOTE: Bake has no preview if any object has a modifier. Bake time depends on final geometry. Geometry Nodes bake time is longer than any other modifier)
-
 - Fixed bug: Animated Border. If "Crop to render region" option is enabled, final image position is wrong. 
-
 - Fixed bug: Animated Border. Removed fade while crop region is near final image borders.
 
