@@ -39,6 +39,17 @@ First you need to create keyframes using the in-built Keyframe System, then you 
 - Option to blur edges based on ellipse mask.
 - Option to control the blur size.
 
+### Object Border feature:
+
+Like Animated Border, Object Border will make your life easier. Render region based on selected objects, as simple as that.
+
+- Render region based on selected objects.
+- Bake system.
+- Preview crop region while scrolling the timeline.
+- Option to create a new Blender file with a composition that blurs the edges of the image.
+- Option to blur edges based on ellipse mask.
+- Option to control the blur size.
+
 ### Common features:
 
 - Option to use Blender's output file instead of the same folder as Blend file.
@@ -67,6 +78,7 @@ Video: https://youtu.be/YtLWObFs2yU
 
 - [How to install this add-on](https://github.com/OlyDJ/SplitRenderTool/wiki/How-to-install-this-addon)
 - [How to use this add-on](https://github.com/OlyDJ/SplitRenderTool/wiki/How-to-use-this-addon)
+
 
 ### Troubleshooting
 
