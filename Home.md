@@ -81,6 +81,7 @@ Video: https://youtu.be/YtLWObFs2yU
 
 ### Changelog
 
+- [Changelog](https://github.com/OlyDJ/SplitRenderTool/wiki/Changelog)
 
 ### Troubleshooting
 
