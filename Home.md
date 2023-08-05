@@ -79,6 +79,8 @@ Video: https://youtu.be/YtLWObFs2yU
 - [How to install this add-on](https://github.com/OlyDJ/SplitRenderTool/wiki/How-to-install-this-addon)
 - [How to use this add-on](https://github.com/OlyDJ/SplitRenderTool/wiki/How-to-use-this-addon)
 
+### Changelog
+
 
 ### Troubleshooting
 
