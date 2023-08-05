@@ -6,7 +6,7 @@ Split Render Tool is the add-on you need.
 Supports Blender 2.93.3 - 3.6, and both Cycles and Eevee engines. (NOTE: Eevee does not support Split Render animations yet)
 
 SRT brings 2 different functionalities to you:
-On one hand, you will be able to animate Blender's crop area frame by frame, bringing the ability to render any part in your scene. This way you don't need to render the whole frame, saving you a lot of time.
+On one hand, you will be able to animate Blender's crop area frame by frame, bringing the ability to render any part in your scene. This way you don't need to render the whole frame, saving you a lot of time. Also there is Object Border method, which does the same, but based on selected objects.
 And on the other hand, it claims to be able to render any file size and any project, on any hardware using your GPU (NOTE: 512 and 1GB GPUs will not be able to render large files resolutions yet, like 8K +). It will split the render into small pieces, and merge them later. User interaction is not needed at all to merge split files.
 
 SRT goes far away from other similar add-ons, being able to render single frames, and animations. Render in any file format, being able (in OpenEXR Multilayer format) to separate passes into different files.
