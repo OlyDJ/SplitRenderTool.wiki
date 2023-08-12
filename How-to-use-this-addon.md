@@ -11,7 +11,7 @@
 
 ![SRT_01](https://github.com/OlyDJ/SplitRenderTool/assets/22233240/1d2d11d6-e347-4031-af2b-deb14b050e0c)
 
-- Click Enable SRT button in addon preferences
+- Click Enable SRT button in add-on preferences
 
 ![SRT_02](https://github.com/OlyDJ/SplitRenderTool/assets/22233240/96fd68df-c79e-42a1-bfac-fd7fedf7c170)
 
@@ -41,7 +41,7 @@
 
 ![SRT_01](https://github.com/OlyDJ/SplitRenderTool/assets/22233240/1d2d11d6-e347-4031-af2b-deb14b050e0c)
 
-- Click Enable SRT button in addon preferences
+- Click Enable SRT button in add-on preferences
 
 - Select "Animated Border" method
 
@@ -67,3 +67,44 @@
 	(NOTE: Because it is in pixels, you will need to adjust this value depending on final resolution. 15 - 30 pixels is ok for 1920x1080 resolution)
 
 ![SRT_10](https://github.com/OlyDJ/SplitRenderTool/assets/22233240/daaa18c0-405c-4ccd-b30e-aa0fa1409084)
+
+
+### Object border	
+
+- Set your scene settings as usual (file format, resolution, start and end frames, passes, etc).
+
+- Click Enable SRT button in add-on preferences.
+
+![SRT_002_11](https://github.com/OlyDJ/SplitRenderTool/assets/22233240/ac77880f-da56-4d1e-8fb9-3652652f3749)
+
+- Select "Object Border" method.
+
+- Select your desired objects.
+
+![SRT_002_12](https://github.com/OlyDJ/SplitRenderTool/assets/22233240/4550d209-1892-43ae-ba78-4f98dde5c3d0)
+
+- Press "Bake objects" button.
+
+- Now you can press Render Object border.
+
+
+
+### Split Layers	
+
+- Set your scene settings as usual (file format, resolution, start and end frames, passes, etc).
+
+- Click Enable SRT button in add-on preferences.
+
+![SRT_002_13](https://github.com/OlyDJ/SplitRenderTool/assets/22233240/a8f5c2d0-0363-41a8-9fe1-b886a43f19a3)
+
+- Select "Split layers" method.
+
+- Select all "foreground" objects and add them to SRT Layer1.
+
+- Select all "background" objects and add them to SRT Layer2.
+
+- Select all "detail" objects and add them to SRT Layer3.
+
+![SRT_002_14](https://github.com/OlyDJ/SplitRenderTool/assets/22233240/6ae93cb8-0793-48fb-85be-dfde2c9d988e)
+
+
