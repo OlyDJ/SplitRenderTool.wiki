@@ -109,4 +109,4 @@
 
 - You can change any of this settings:
 
-![SRT_002_14-2](https://github.com/OlyDJ/SplitRenderTool/assets/22233240/3c0fb9ce-bc0b-43d7-8a0c-523cc0696da7)
+![SRT_002_14-2](https://github.com/OlyDJ/SplitRenderTool/assets/22233240/d4a1ac78-6b61-4fb5-80bc-a1593ed8f698)
