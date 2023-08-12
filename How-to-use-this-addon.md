@@ -107,5 +107,6 @@
 
 ![SRT_002_14](https://github.com/OlyDJ/SplitRenderTool/assets/22233240/6ae93cb8-0793-48fb-85be-dfde2c9d988e)
 
+- You can change any of this settings:
 
 ![SRT_002_14-2](https://github.com/OlyDJ/SplitRenderTool/assets/22233240/3c0fb9ce-bc0b-43d7-8a0c-523cc0696da7)
